@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Image Stego Challenge</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style>
+    body { font-family: Arial, sans-serif; background:#0b0f19; color:#e6eef6; max-width:900px; margin:40px auto; padding:20px; }
+    .card { background:#0f1724; padding:16px; border-radius:8px; margin-bottom:16px; border:1px solid #1f2937; }
+    .btn { display:inline-block; background:#38bdf8; color:#000; padding:10px 16px; border-radius:8px; text-decoration:none; font-weight:600; }
+    img { max-width:100%; border-radius:8px; margin-top:12px; border:1px solid #1f2937; }
+  </style>
+</head>
+<body>
+  <h1>Image Steganography — Stego Challenge</h1>
+  <div class="card">
+    <h2>Download the cover image</h2>
+    <p>Find the hidden file inside the image using your favorite stego tools.</p>
+    <a class="btn" href="car-speed1234.jpg" download>Download image</a>
+  </div>
+
+  <div class="card">
+    <h2>Preview</h2>
+    <img src="car-speed1234.jpg" alt="Stego cover image">
+  </div>
+
+  <div class="card">
+    <h2>Hints</h2>
+    <ul>
+      <li>Try <code>steghide</code>, <code>zsteg</code>, <code>strings</code> or a custom LSB script.</li>
+      <li>Flag format: <code>FLAG{...}</code></li>
+    </ul>
+  </div>
+</body>
+</html>
